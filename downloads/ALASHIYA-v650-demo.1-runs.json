@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "data_release": "v650-demo.1",
+  "updated_at": "2026-12-26",
+  "provenance": "ALASHIYA · selected research summaries and catalogue references",
+  "rights_status": "Preview metadata only · no redistribution licence granted",
+  "items": [
+    {
+      "version": 650,
+      "sha256": "1ed7407b7f24e8af4586feb87e3b4efd194b68a9dd831832d52e9b3278054fcc",
+      "report_sha256": "0e4be2758f210878603aced7fe605de2390a6f463b764609765f5a2dbf574f25",
+      "bytes": 7336,
+      "tables": [
+        "priority_registry.tsv"
+      ],
+      "title_ru": "v650 — Контрольная точка: 149 циклов после v500",
+      "id": "v650",
+      "title": "Priority register at v650",
+      "type": "Audit",
+      "question": "Which targets advanced across the 149 reports reviewed by v650?",
+      "result": "The register tracks 18 research priorities. Some Arpera handles may overlap. The audit found new archive references for ##207A, while the original negatives remain unavailable.",
+      "next": "Check individual sources behind each mention before revising object status.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt1910",
+        "pt2051",
+        "CM207A",
+        "SURF7"
+      ]
+    },
+    {
+      "version": 646,
+      "sha256": "a95520d2fe206049b2ce89d1a793df5af00b8bb52d3b3d16e5ba64c5af34223f",
+      "report_sha256": "a82482a2f79799b34531c0d74551cf21fd1bfeb24c6e51b1c6531345bad04a5b",
+      "bytes": 4021,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v646 — Архив негативов с надписанными шариками Энкоми",
+      "id": "v646",
+      "title": "The missing negatives of Enkomi",
+      "type": "Archive",
+      "question": "Do the photographic collections contain identifiable views of the clay balls?",
+      "result": "Catalogue 34 CDF 713 lists 16 negatives and one manuscript sheet. No individual negative has been linked to pt1910, pt2051 or the seven-sign surface find.",
+      "next": "Match dates and field numbers on the identification sheet before associating images.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt1910",
+        "pt2051",
+        "SURF7"
+      ]
+    },
+    {
+      "version": 644,
+      "sha256": "ec78cbbb57606706e59398fb59259e48e0a389a67c482fd7692be46aab941a05",
+      "report_sha256": "0500e654cbbb913b0a545733047198f37528d44842832334de2cd86ac0a681bc",
+      "bytes": 5262,
+      "tables": [
+        "registry.tsv",
+        "ball_sequences.tsv"
+      ],
+      "title_ru": "v644 — Хронологическая проверка кандидатов Энкоми 1971",
+      "id": "v644",
+      "title": "Checking find years against the corpus",
+      "type": "Control",
+      "question": "Could the 1971 balls be known finds from earlier seasons?",
+      "result": "Find dates exclude 32 possible matches. One damaged entry, ##087, remains uncertain. This test cannot establish that the 1971 finds are absent from every publication.",
+      "next": "Inspect the damaged object and check remaining catalogue coverage.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt2051",
+        "SURF7"
+      ]
+    },
+    {
+      "version": 643,
+      "sha256": "98fe0d3e33a4953d6c72107e68f274519ea55b6a0d814c4d13fa2d557be825bc",
+      "report_sha256": "c3dbab0b1d2cd00704d91cd722e3e091ffaae437542f3fd7203338d5c11f6a6b",
+      "bytes": 4398,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v643 — ENKO-1971-4E-3: оригинальный полевой номер pt2051",
+      "id": "v643",
+      "title": "A field number for the three-sign ball",
+      "type": "Archive",
+      "question": "Which record describes the ball from the 1971 excavation?",
+      "result": "A diary identifies pt2051 and reports three marks impressed before firing. The entry gives no drawing, museum number or exact dimensions.",
+      "next": "Locate the original inventory and compare its photograph with the diary.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt2051"
+      ]
+    },
+    {
+      "version": 641,
+      "sha256": "caa5655907de6960ddd4c03f3da976a2ddcba56d7d6d9de0f94d551827090a86",
+      "report_sha256": "557e6ee688576c92af3f93db1116663f2c4cf763b7a5e48aff2591de381c5452",
+      "bytes": 5533,
+      "tables": [
+        "registry.tsv",
+        "ball_sequences.tsv"
+      ],
+      "title_ru": "v641 — Семизначный шарик Энкоми, зарегистрированный весной 1971",
+      "id": "v641",
+      "title": "A surface find south of street 5",
+      "type": "Archive",
+      "question": "How many finds does the 1971 publication describe?",
+      "result": "Page 329 describes a separate seven-sign ball collected from the surface. The printed season number was corrected in a later report.",
+      "next": "Check both season numbers in the photographic archive.",
+      "date": "2026-12-26",
+      "targets": [
+        "SURF7"
+      ]
+    },
+    {
+      "version": 640,
+      "sha256": "667a292aee7fc70f446edbc8de8d7ab078a0ca356b4faca68ac5d00576d27e8a",
+      "report_sha256": "7c2f7f13b6502c96b9053d6759530867896fce5f683fb81edd815eb8a5d907af",
+      "bytes": 5020,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v640 — Точный инвентарь и контекст ADD247: Энкоми, A.72.13",
+      "id": "v640",
+      "title": "Where A.72.13 was found",
+      "type": "Archive",
+      "question": "Does the primary publication support the earlier date check?",
+      "result": "The excavators describe a five-sign ball between floors in 1972. Its context differs from the pit recorded in 1969.",
+      "next": "Retain the 1972 inventory number and its own context.",
+      "date": "2026-12-26",
+      "targets": [
+        "ADD247"
+      ]
+    },
+    {
+      "version": 636,
+      "sha256": "de6002b573b474b53117e8b872b45cf8d3eb93f655f6d5d46bec9a7ce847a6cd",
+      "report_sha256": "d8354703875239c5bfcab32b599f7f406729207c95c39bd4990445a0e06840bc",
+      "bytes": 4804,
+      "tables": [
+        "comparison.tsv",
+        "registry.tsv"
+      ],
+      "title_ru": "v636 — все четыре «неопознанных» изображения 8PV3481 идентифицированы по музейным карточкам",
+      "id": "v636",
+      "title": "Four clay balls, four museum numbers",
+      "type": "Cross-check",
+      "question": "Can the numbers on plate 8 PV 3481 identify the objects?",
+      "result": "Louvre inventory records link all four numbers to clay balls excavated in 1949. Three earlier visual predictions agree. The fourth match relies on the field number.",
+      "next": "Check signs against each complete surface. A match between records adds no new text.",
+      "date": "2026-12-26",
+      "targets": [
+        "AM2226",
+        "AM2225",
+        "AM2231",
+        "AM2229"
+      ]
+    },
+    {
+      "version": 635,
+      "sha256": "5bfeff5c1335e42d50a43b4bf4bd49282b4acc796d67e6a124c2dd1437cb85b8",
+      "report_sha256": "9808a005d8145f3cc27d411f6f336c63fb79e6d5333c60929ba9135a5549c589",
+      "bytes": 6436,
+      "tables": [
+        "registry.tsv",
+        "ball_sequences.tsv",
+        "candidates.tsv"
+      ],
+      "title_ru": "v635 — первая сверка четырёх старых развёрток с корпусом, семь фотопластин",
+      "id": "v635",
+      "title": "Repeating signs on a curved surface",
+      "type": "Comparison",
+      "question": "Can a repeated form identify the start of a circular sequence?",
+      "result": "A comparison of 86 edition rows found 66 with unambiguous numeric formatting. Rotations suggested matches for field numbers 5115 and 4072. A repeating shape is insufficient for identification.",
+      "next": "Test the predicted matches against museum numbers in v636.",
+      "date": "2026-12-26",
+      "targets": [
+        "AM2226",
+        "AM2225",
+        "AM2231",
+        "AM2229"
+      ]
+    },
+    {
+      "version": 632,
+      "sha256": "ec8a289fca29372acfb00871db1c7a7a722df94d07683785e6fa2bf3a31ebb6b",
+      "report_sha256": "dcb86df922ba2d22f7a4b8622434192db7be76a4f914f93f18c6a9b6b44d4289",
+      "bytes": 6572,
+      "tables": [
+        "transport_reference.tsv",
+        "registry.tsv",
+        "prior_cards.tsv"
+      ],
+      "title_ru": "v632 — оригинальная шестизначная каменная надпись и отрицательные контроли",
+      "id": "v632",
+      "title": "The six signs on a limestone channel",
+      "type": "Archive",
+      "question": "What does the field drawing preserve?",
+      "result": "The record describes six incised signs, two affected by damage. A correspondence with ##187 remains provisional.",
+      "next": "Obtain the catalogue entry that links the object to its inventory number.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt2002"
+      ]
+    },
+    {
+      "version": 629,
+      "sha256": "2bab943722b11f0e69320a9a0ef0568a48a7914f98e4542ccd9c9645b19f5c1e",
+      "report_sha256": "a2a94ffa4fa143466f3ba0f033398d059d54058c9d47ea74a887f94649dbfdab",
+      "bytes": 4147,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v629 — исключение ADD247 из кандидатов на pt1910",
+      "id": "v629",
+      "title": "Ruling out a duplicate of pt1910",
+      "type": "Control",
+      "question": "Could the published ADD247 be the 1969 field find?",
+      "result": "The published object dates to the 1972 season. The date difference rules out this match while leaving other possible identifications open.",
+      "next": "Check the original excavation report and inventory, followed up in v640.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt1910",
+        "ADD247"
+      ]
+    },
+    {
+      "version": 628,
+      "sha256": "3ac4afe02990ee0067e2255712b1894f8fab5e67ace8e729fdcd36eeb3ee9403",
+      "report_sha256": "f5ceca1744c4dae536cc83a293d67cf76d77c87cd0c8c4238a55637d4852732e",
+      "bytes": 5218,
+      "tables": [
+        "registry.tsv",
+        "candidates.tsv"
+      ],
+      "title_ru": "v628. Дополнительный подписанный шарик Энкоми 1969: pt1910",
+      "id": "v628",
+      "title": "Two diaries, one field number",
+      "type": "Archive",
+      "question": "Do the entries for pt1910 refer to the same find?",
+      "result": "Both entries give 17 November 1969 and the same field number. Their measured depths differ by 30 cm. The sketch contains no signs.",
+      "next": "Find an object-specific photograph and a museum inventory number.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt1910"
+      ]
+    },
+    {
+      "version": 624,
+      "sha256": "93804c23bf60e1557c30929fa16158c185f4cb87954a34fedceaad32e0bde694",
+      "report_sha256": "6540fe13f62e03ed89bc7d836d1af4f618f087e04f1100d28739f979feb1e13d",
+      "bytes": 4454,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v624. Точный архив фото таблички ##207A и независимый контроль ручки 1891",
+      "id": "v624",
+      "title": "Tracing photographs of tablet ##207A",
+      "type": "Archive",
+      "question": "Where are the photographs of pt1894 described?",
+      "result": "The catalogue lists eight photographs and four strips of negatives in 34 CDF 750-1. It does not show which views predate cleaning.",
+      "next": "Inspect the originals and establish the order of the exposures.",
+      "date": "2026-12-26",
+      "targets": [
+        "CM207A"
+      ]
+    },
+    {
+      "version": 619,
+      "sha256": "0f42b55b543cfe37cf06cff67bcbd558ac54992992652e2098ac32f77bcde52b",
+      "report_sha256": "ff36480326d189e250935f207bcb6a6d5014ccc8ffb3d9c7cfe5d425056cfe78",
+      "bytes": 4044,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v619. Энкоми 1969: находочные контексты четырёх шариков и фрагмента таблички",
+      "id": "v619",
+      "title": "Enkomi’s first inventory of 1969",
+      "type": "Archive",
+      "question": "Which measurements belong to fragment A?",
+      "result": "Inventory 20.01 records measurements and the position of pt1894. They apply to one fragment only. The proposed join with 1193 remains disputed.",
+      "next": "Compare the fracture surfaces with pre-cleaning photographs.",
+      "date": "2026-12-26",
+      "targets": [
+        "CM207A"
+      ]
+    },
+    {
+      "version": 609,
+      "sha256": "b545c10438e8e0d879310ecf3d75a4af1abc23a2696a68a84d3ec5325f8e9859",
+      "report_sha256": "4792ccedaf9deaa2db8d0a06c962fa796af7d0969f61dddffdea9461dd464709",
+      "bytes": 3990,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v609 — находка 21 ноября 1967 г.: расстояние между надписанным шаром и гирей",
+      "id": "v609",
+      "title": "A ball and a weight on the same floor",
+      "type": "Cross-check",
+      "question": "How close together were the two finds?",
+      "result": "The diary places a weight a few centimetres from the ball. A 20 cm discrepancy between depth records remains. Proximity cannot establish an administrative function.",
+      "next": "Compare the assemblage with independent contexts.",
+      "date": "2026-12-26",
+      "targets": [
+        "pt1651A"
+      ]
+    },
+    {
+      "version": 602,
+      "sha256": "91f82e8c76001b4b55f031e9e7b1f92cb9f9d516bfe355176dd8f5ba23d74267",
+      "report_sha256": "cdb0dc1af270c54bbc70e23a79d314631abf1b59ca1c6f40ebf55c718e0920c6",
+      "bytes": 6220,
+      "tables": [
+        "registry.tsv"
+      ],
+      "title_ru": "v602. Найдена исходная прорисовка ручки 17.46 из дромоса T1409 и три шара 1965",
+      "id": "v602",
+      "title": "Three marks on a jug handle",
+      "type": "Archive",
+      "question": "What is visible on the drawing of 17.46?",
+      "result": "The drawing records at least three marks on a handle from a tomb passage. Neither their attribution nor an exact match to another publication is secure.",
+      "next": "Inspect a photograph of the handle and compare the reported vessel.",
+      "date": "2026-12-26",
+      "targets": [
+        "T1409"
+      ]
+    },
+    {
+      "version": 413,
+      "sha256": "93bf6f2417d2650faee32dde584901068e9090d3cc6b6be653d08556afb6c795",
+      "report_sha256": "c8c625da732aaab968fa1d66ea6648668c234dba062ece32f1056c2d035bf00d",
+      "bytes": 8175,
+      "tables": [
+        "sources.tsv",
+        "key.tsv",
+        "rating.tsv",
+        "geometry.tsv"
+      ],
+      "title_ru": "ALASHIYA v413 — калибровка фотопоиска надписей на металлических чашах",
+      "id": "v413",
+      "title": "When small photographs hide signs",
+      "type": "Comparison",
+      "question": "How often can a short inscription be seen in a small photograph?",
+      "result": "Five positive controls were examined at two resolutions. Only one group was clear at 96 px and three at 256 px. The observer had seen the originals. No specificity estimate is justified.",
+      "next": "Obtain complementary views around each rim. Preserve uncertain and unseen areas separately.",
+      "date": "2026-12-25",
+      "targets": [
+        "CM179",
+        "CM180"
+      ]
+    }
+  ]
+}

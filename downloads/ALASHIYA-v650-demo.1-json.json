@@ -1,0 +1,727 @@
+{
+  "schema_version": "1.0",
+  "data_release": "v650-demo.1",
+  "updated_at": "2026-12-26",
+  "provenance": "ALASHIYA · selected research summaries and catalogue references",
+  "rights_status": "Preview metadata only · no redistribution licence granted",
+  "items": [
+    {
+      "id": "AM2336",
+      "title": "Enkomi clay tablet",
+      "type": "Tablet",
+      "material": "Fired clay",
+      "place": "Enkomi, Cyprus",
+      "period": "1230–1050 BCE",
+      "dimensions": "12.1 × 8 cm",
+      "collection": "Musée du Louvre",
+      "status": "Museum",
+      "aliases": [
+        "Enk. 53 5"
+      ],
+      "identity": true,
+      "visual": true,
+      "attribution": "CM2 · Jastrow, Commons catalogue",
+      "note": "The Louvre lists this tablet from Enkomi under both a museum number and an excavation number. The photograph shows rows of impressed signs on one face.",
+      "next": "Compare a second view and an independent edition before assigning sign numbers.",
+      "sources": [
+        [
+          "Louvre · AM 2336",
+          "https://collections.louvre.fr/en/ark:/53355/cl010131738"
+        ]
+      ],
+      "runs": [],
+      "rights_status": "Public domain",
+      "photo_credit": "Jastrow · public domain",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Tablet_cypro-minoan_2_Louvre_AM2336.jpg",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "period": "1600–1050 BCE",
+      "collection": "Musée du Louvre",
+      "identity": true,
+      "status": "Museum",
+      "id": "AM2226",
+      "title": "Inscribed clay ball",
+      "dimensions": "Ø 2.0 cm",
+      "signs": 5,
+      "aliases": [
+        "Enk. 49 4072",
+        "##026",
+        "ENKO Abou 023"
+      ],
+      "visual": true,
+      "runs": [
+        635,
+        636
+      ],
+      "note": "The field number 4072 on an early photographic plate matches the Louvre catalogue. The link identifies a known object from the 1949 excavations.",
+      "next": "Compare the complete surface against the early drawing and check each sign independently.",
+      "sources": [
+        [
+          "Louvre · AM 2226",
+          "https://collections.louvre.fr/en/ark:/53355/cl010131598"
+        ],
+        [
+          "Schaeffer archive · 8 PV 3481",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r27885zhr5bw7k/f1"
+        ],
+        [
+          "Valério (2016), Appendix A, p. 457",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "readings": [
+        [
+          "Olivier · earlier edition",
+          "23–75–55–09–75",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ],
+        [
+          "Valério · revised forms",
+          "23–73–55–09–73",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "crosscheck": "The plate and catalogue refer to the same object.",
+      "rights_status": "Public domain",
+      "photo_credit": "Jastrow · public domain",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Clay_ball_cypro-minoan_Louvre_AM2226.jpg",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "period": "1600–1050 BCE",
+      "collection": "Musée du Louvre",
+      "identity": false,
+      "status": "Museum",
+      "id": "AM2235",
+      "title": "Incised clay ball",
+      "dimensions": "Ø 2.3 cm",
+      "aliases": [],
+      "visual": true,
+      "attribution": "CM1 · Commons description",
+      "note": "The image record identifies a ball excavated in 1955. Its original upload comment gives a conflicting number. This photograph cannot identify other finds from Enkomi.",
+      "next": "Resolve the upload discrepancy against the museum register.",
+      "sources": [
+        [
+          "Commons · object information",
+          "https://commons.wikimedia.org/wiki/File:Clay_ball_cypro-minoan_Louvre_AM2235.jpg"
+        ]
+      ],
+      "runs": [],
+      "rights_status": "Public domain",
+      "photo_credit": "Jastrow · public domain",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Clay_ball_cypro-minoan_Louvre_AM2235.jpg",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "pt1910",
+      "title": "Clay ball from sector 7W104",
+      "status": "Candidate",
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "aliases": [
+        "7W104",
+        "ENKO 1969"
+      ],
+      "runs": [
+        628,
+        629,
+        646,
+        650
+      ],
+      "note": "Two field diaries record an inscribed ball on 17 November 1969. Courtois gives a depth of 1 m and Nicolardot gives 1.30 m. The pit cuts across several layers. Neither an inventory number nor an object photograph is known.",
+      "next": "Check the 34 CDF 713 identification sheet and Cyprus Museum register for 7W104.",
+      "crosscheck": "A.72.13 was found in 1972. Other duplicates remain possible.",
+      "sources": [
+        [
+          "Courtois · 34 CDF 138/8, p. 18",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22419zwlkt38k/f39"
+        ],
+        [
+          "Nicolardot · 34 CDF 139/4d, p. 13",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22425z8shxzmk/f25"
+        ],
+        [
+          "Collège de France · 34 CDF 713 (inventory only)",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ead.html?id=FR075CDF_00CDF0034&c=FR075CDF_00CDF0034_de-450"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "pt2051",
+      "title": "Three signs from street 3",
+      "status": "Candidate",
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "aliases": [
+        "ENKO-1971-4E-3",
+        "4E A1"
+      ],
+      "signs": 3,
+      "runs": [
+        643,
+        644,
+        646,
+        650
+      ],
+      "note": "The 1971 diary describes three signs impressed before firing on a grey clay ball. The writer assigned them to Cypro-Minoan. No drawing or museum number accompanies the entry.",
+      "next": "Locate the C.71 inventory and match the original diary to a photograph.",
+      "sources": [
+        [
+          "34 CDF 139/11 · p. 23",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22433zrkqwnck/f49"
+        ],
+        [
+          "Collège de France · 34 CDF 713 (inventory only)",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ead.html?id=FR075CDF_00CDF0034&c=FR075CDF_00CDF0034_de-450"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "CM179",
+      "title": "Bronze bowl A",
+      "type": "Bowl",
+      "material": "Bronze",
+      "place": "Unknown",
+      "dimensions": "19.5 × 8.8 cm",
+      "collection": "Cyprus Museum",
+      "aliases": [
+        "##179",
+        "CYPR Mvas 002",
+        "N14",
+        "Met. 207"
+      ],
+      "status": "Documented",
+      "signs": 10,
+      "identity": true,
+      "runs": [
+        413
+      ],
+      "note": "The fourth sign and the final sign differ between editions. Perna considers 024 possible after examining the object. No secure findspot connects the bowl to Enkomi.",
+      "next": "Compare the fourth and final signs on close photographs. Test the two bowls together when measuring the effect of shared provenance.",
+      "readings": [
+        [
+          "Valério (2016) · p. 498",
+          "102–109–004–013–023 | 004–004–097 | 006–012",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=504"
+        ],
+        [
+          "Perna (2020) · pp. 87–88, fig. 8",
+          "102–109–004–008–023 | 004–004–097 | 006–012/024",
+          "https://journals.openedition.org/cchyp/pdf/283#page=90"
+        ]
+      ],
+      "sources": [
+        [
+          "O. Masson, Minos, pp. 66–72, plates I–II",
+          "https://revistas.usal.es/dos/index.php/0544-3733/es/article/download/2184/2236/5681"
+        ],
+        [
+          "Valério · Appendix A, p. 498",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=504"
+        ],
+        [
+          "Perna · fig. 8",
+          "https://journals.openedition.org/cchyp/pdf/283#page=90"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "CM180",
+      "title": "Bronze bowl B",
+      "type": "Bowl",
+      "material": "Bronze",
+      "place": "Unknown",
+      "dimensions": "17.7 × 7.2 cm",
+      "aliases": [
+        "##180",
+        "CYPR Mvas 003",
+        "No. 25"
+      ],
+      "status": "Documented",
+      "signs": 7,
+      "runs": [
+        413
+      ],
+      "note": "Masson describes seven signs and a divider on bowl B. A shared origin with bowl A remains possible. Counting the two as independent Enkomi finds would overstate the geographical evidence.",
+      "next": "Recover the acquisition history for no. 25 and compare it with N14.",
+      "sources": [
+        [
+          "O. Masson, Minos, pp. 66–72, plates I–II",
+          "https://revistas.usal.es/dos/index.php/0544-3733/es/article/download/2184/2236/5681"
+        ],
+        [
+          "Valério · Appendix A",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=504"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "CM207A",
+      "title": "Enkomi tablet fragment",
+      "type": "Tablet",
+      "material": "Clay",
+      "place": "Enkomi, Cyprus",
+      "dimensions": "112 × 103 × 20–30 mm",
+      "aliases": [
+        "##207A",
+        "20.01",
+        "pt1894",
+        "ENKO Atab 002a"
+      ],
+      "identity": true,
+      "status": "Documented",
+      "runs": [
+        619,
+        624,
+        650
+      ],
+      "note": "The 1969 inventory records a fragment near bedrock. Its diagram gives the layout of the lines. A proposed join with fragment 1193 (##207B) remains disputed.",
+      "next": "Inspect the eight photographs and four strips of negatives in 34 CDF 750-1. Compare the edges before accepting the join.",
+      "sources": [
+        [
+          "34 CDF 152/1 · p. 8",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22450ztc90lpk/f5"
+        ],
+        [
+          "34 CDF 750-1 · catalogue",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ead.html?id=FR075CDF_00CDF0034&c=FR075CDF_00CDF0034_de-712"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "period": "1600–1050 BCE",
+      "collection": "Musée du Louvre",
+      "identity": true,
+      "status": "Museum",
+      "id": "AM2225",
+      "title": "Inscribed clay ball",
+      "dimensions": "Ø 2.2 cm",
+      "signs": 8,
+      "aliases": [
+        "Enk. 49 5115",
+        "##025",
+        "ENKO Abou 022"
+      ],
+      "visual": false,
+      "runs": [
+        635,
+        636
+      ],
+      "note": "The field number 5115 on an early photographic plate matches the Louvre catalogue. The link identifies a known object from the 1949 excavations.",
+      "next": "Compare the complete surface against the early drawing and check each sign independently.",
+      "sources": [
+        [
+          "Louvre · AM 2225",
+          "https://collections.louvre.fr/en/ark:/53355/cl010131597"
+        ],
+        [
+          "Schaeffer archive · 8 PV 3481",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r27885zhr5bw7k/f1"
+        ],
+        [
+          "Valério (2016), Appendix A, p. 457",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "readings": [
+        [
+          "Valério · p. 457",
+          "27–82–13 | 23–72–12–09–72",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "crosscheck": "The plate and catalogue refer to the same object.",
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "period": "1600–1050 BCE",
+      "collection": "Musée du Louvre",
+      "identity": true,
+      "status": "Museum",
+      "id": "AM2231",
+      "title": "Inscribed clay ball",
+      "dimensions": "Ø 2.0 cm",
+      "signs": 3,
+      "aliases": [
+        "Enk. 49 4034",
+        "##028",
+        "ENKO Abou 025"
+      ],
+      "visual": false,
+      "runs": [
+        635,
+        636
+      ],
+      "note": "The field number 4034 on an early photographic plate matches the Louvre catalogue. The link identifies a known object from the 1949 excavations.",
+      "next": "Compare the complete surface against the early drawing and check each sign independently.",
+      "sources": [
+        [
+          "Louvre · AM 2231",
+          "https://collections.louvre.fr/en/ark:/53355/cl010131603"
+        ],
+        [
+          "Schaeffer archive · 8 PV 3481",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r27885zhr5bw7k/f1"
+        ],
+        [
+          "Valério (2016), Appendix A, p. 457",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "crosscheck": "The plate and catalogue refer to the same object.",
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "period": "1600–1050 BCE",
+      "collection": "Musée du Louvre",
+      "identity": true,
+      "status": "Museum",
+      "id": "AM2229",
+      "title": "Inscribed clay ball",
+      "dimensions": "Ø 2.2 cm",
+      "signs": 4,
+      "aliases": [
+        "Enk. 49 4091",
+        "##029",
+        "ENKO Abou 026"
+      ],
+      "visual": false,
+      "runs": [
+        635,
+        636
+      ],
+      "note": "The field number 4091 on an early photographic plate matches the Louvre catalogue. The link identifies a known object from the 1949 excavations.",
+      "next": "Compare the complete surface against the early drawing and check each sign independently.",
+      "sources": [
+        [
+          "Louvre · AM 2229",
+          "https://collections.louvre.fr/en/ark:/53355/cl010131601"
+        ],
+        [
+          "Schaeffer archive · 8 PV 3481",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r27885zhr5bw7k/f1"
+        ],
+        [
+          "Valério (2016), Appendix A, p. 457",
+          "https://diposit.ub.edu/server/api/core/bitstreams/1419cfea-e25f-44dd-9a8c-74e9836ae05e/content#page=463"
+        ]
+      ],
+      "crosscheck": "The plate and catalogue refer to the same object.",
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "T1409",
+      "title": "Jug handle from tomb T1409",
+      "type": "Handle",
+      "material": "Clay",
+      "place": "Enkomi, Cyprus",
+      "aliases": [
+        "17.46",
+        "T1409 dromos"
+      ],
+      "dimensions": "5.2 cm preserved",
+      "status": "Candidate",
+      "identity": true,
+      "visual": true,
+      "runs": [
+        602
+      ],
+      "note": "The drawing shows at least three marks on a handle. A vessel from this passage also appears in Hirschfeld’s study. The two references may concern different objects.",
+      "next": "Compare the drawing with a photograph and check the vessel catalogue.",
+      "sources": [
+        [
+          "Courtois · 34 CDF 150, p. 12",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22449zc4vrv8k/f27"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "pt2002",
+      "title": "Inscribed limestone channel",
+      "type": "Channel",
+      "material": "Limestone",
+      "place": "Enkomi, Cyprus",
+      "aliases": [
+        "21.109",
+        "6W 114"
+      ],
+      "signs": 6,
+      "status": "Documented",
+      "identity": true,
+      "visual": true,
+      "runs": [
+        632
+      ],
+      "note": "The inventory records six incised signs along the right side. One was struck and another is incomplete. A link to ##187 is plausible but unconfirmed.",
+      "next": "Check the catalogue page for ENKO Pblo 001 against inventory 21.109.",
+      "sources": [
+        [
+          "34 CDF 153/1 · p. 55",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22453zlgsbxsk/f121"
+        ],
+        [
+          "34 CDF 153/1 · p. 56",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22453zlgsbxsk/f123"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "pt1651A",
+      "title": "Clay ball beside a weight",
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "status": "Documented",
+      "identity": true,
+      "aliases": [
+        "##079",
+        "19.14"
+      ],
+      "runs": [
+        609
+      ],
+      "note": "A diary places a haematite weight a few centimetres from the inscribed ball on a burnt floor. Their proximity alone cannot establish what the ball was used for.",
+      "next": "Resolve the 20 cm depth discrepancy and compare other floor assemblages.",
+      "sources": [
+        [
+          "Courtois · 34 CDF 138/5a, p. 57",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22406zphppnhk/f117"
+        ],
+        [
+          "Courtois · p. 58",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ark:/72507/r22406zphppnhk/f119"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "SURF7",
+      "title": "Surface find south of street 5",
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "status": "Candidate",
+      "signs": 7,
+      "aliases": [
+        "ENKO-1971-SURF-7",
+        "ENKO1971SURF7"
+      ],
+      "runs": [
+        641,
+        644,
+        646,
+        650
+      ],
+      "note": "The 1971 excavation report describes a ball with seven signs collected on the surface. The text gives no photograph or inventory number.",
+      "next": "Search the season records under both XXI and XXII and inspect the register.",
+      "sources": [
+        [
+          "E. & J. Lagarce · Syria 48, p. 329",
+          "https://www.persee.fr/doc/syria_0039-7946_1971_num_48_3_6254#syria_0039-7946_1971_num_48_3_T1_0329_0000"
+        ],
+        [
+          "Collège de France · 34 CDF 713 (inventory only)",
+          "https://salamandre.college-de-france.fr/archives-en-ligne/ead.html?id=FR075CDF_00CDF0034&c=FR075CDF_00CDF0034_de-450"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "ADD247",
+      "title": "Ball between two floors",
+      "place": "Enkomi, Cyprus",
+      "material": "Clay",
+      "type": "Ball",
+      "status": "Control",
+      "signs": 5,
+      "identity": true,
+      "aliases": [
+        "A.72.13",
+        "ENKO Abou 084"
+      ],
+      "runs": [
+        629,
+        640
+      ],
+      "note": "The excavators report a five-sign ball from fill between two floors in 1972. Its find year and context rule out identification with the 1969 ball.",
+      "next": "Keep both field histories separate in comparisons.",
+      "sources": [
+        [
+          "Pelon et al. · Syria 50, p. 113",
+          "https://www.persee.fr/doc/syria_0039-7946_1973_num_50_1_6375#syria_0039-7946_1973_num_50_1_T1_0113_0000"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "AM1639",
+      "title": "Cylinder seal with antelopes",
+      "type": "Seal",
+      "material": "Haematite",
+      "place": "Sinda, Cyprus",
+      "period": "Late Bronze II",
+      "collection": "Musée du Louvre",
+      "aliases": [],
+      "status": "Museum",
+      "visual": true,
+      "runs": [],
+      "note": "The photograph shows the small stone cylinder and a rolled impression. Both views document one seal.",
+      "next": "Compare the signs on the cylinder and the impression separately.",
+      "sources": [
+        [
+          "Commons · AM 1639",
+          "https://commons.wikimedia.org/wiki/File:Cylinder_seal_antelope_Louvre_AM1639.jpg"
+        ]
+      ],
+      "rights_status": "Public domain",
+      "photo_credit": "Jastrow · public domain",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Cylinder_seal_antelope_Louvre_AM1639.jpg",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "AM1669",
+      "title": "Cylinder seal with animal combat",
+      "type": "Seal",
+      "material": "Haematite",
+      "place": "Cyprus",
+      "period": "14th century BCE",
+      "collection": "Musée du Louvre",
+      "aliases": [],
+      "status": "Museum",
+      "visual": true,
+      "runs": [],
+      "note": "The image pairs the seal with its impression. The scene and the signs share a single surface.",
+      "next": "Verify the inventory and obtain a separate assessment of the signs.",
+      "sources": [
+        [
+          "Commons · AM 1669",
+          "https://commons.wikimedia.org/wiki/File:Cylinder_seal_Louvre_AM1669.jpg"
+        ]
+      ],
+      "rights_status": "Public domain",
+      "photo_credit": "Jastrow · public domain",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Cylinder_seal_Louvre_AM1669.jpg",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "T97",
+      "title": "Possible inscription on a vessel",
+      "status": "Reference",
+      "type": "Vessel",
+      "material": "Faience",
+      "place": "Unknown",
+      "aliases": [],
+      "runs": [],
+      "note": "A historical catalogue reportedly mentions a possible inscription. Its script is undetermined. T87 is a separate reference.",
+      "next": "Recover the catalogue entry, exact inventory number and object image.",
+      "sources": [
+        [
+          "ALASHIYA · project brief §7",
+          "https://m0on383.github.io/alashiya-lab/corrections/#scope"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "T87",
+      "title": "Separate catalogue reference",
+      "status": "Reference",
+      "type": "Unknown",
+      "material": "Unknown",
+      "place": "Unknown",
+      "aliases": [],
+      "runs": [],
+      "note": "This identifier is retained to prevent a false match with T97. No object description is available in this snapshot.",
+      "next": "Locate the primary entry before attaching object details.",
+      "sources": [
+        [
+          "ALASHIYA · project brief §18",
+          "https://m0on383.github.io/alashiya-lab/corrections/#scope"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    },
+    {
+      "id": "T1907",
+      "title": "Uninscribed ball from tomb 1907",
+      "place": "Unknown",
+      "material": "Unknown",
+      "type": "Ball",
+      "status": "Control",
+      "aliases": [],
+      "signs": 0,
+      "runs": [],
+      "note": "The project brief describes an uninscribed ball as a negative control. Publication no. 245 and inventory 20.245 remain separate references. The source package is missing.",
+      "next": "Check the v682 registry and the original inventory independently.",
+      "sources": [
+        [
+          "ALASHIYA · project brief §7, v682 summary",
+          "https://m0on383.github.io/alashiya-lab/corrections/#scope"
+        ]
+      ],
+      "rights_status": "Metadata only",
+      "review_status": "pending",
+      "strict_corpus": false
+    }
+  ]
+}

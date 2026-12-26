@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "data_release": "v650-demo.1",
+  "updated_at": "2026-12-26",
+  "provenance": "ALASHIYA · selected research summaries and catalogue references",
+  "rights_status": "Preview metadata only · no redistribution licence granted",
+  "items": [
+    {
+      "id": "MET2008.27/#198",
+      "current_state": "exact existing object; high-res photo, excluded strict corpus",
+      "next_evidence": "independent segmentation versus original drawing, compare two uncertain forms; no novel item",
+      "priority": "1"
+    },
+    {
+      "id": "Thebes206",
+      "current_state": "exact ID, competing 3 vs 1 claims, poor drawing; v501 archival route",
+      "next_evidence": "Morgan SISC00928 original cast/full image, check anonymous duplicate",
+      "priority": "1"
+    },
+    {
+      "id": "Thebes203",
+      "current_state": "exact, two crosslike elements visually supported; script uncertain",
+      "next_evidence": "check published impression versus engraving stages, identify candidate independent from prior hypothesis",
+      "priority": "2"
+    },
+    {
+      "id": "Thebes181",
+      "current_state": "exact low-res control",
+      "next_evidence": "full museum image and cast",
+      "priority": "2"
+    },
+    {
+      "id": "Thebes182",
+      "current_state": "exact low-res disputed",
+      "next_evidence": "compare late engraving with cuneiform and ornament controls",
+      "priority": "2"
+    },
+    {
+      "id": "Thebes176",
+      "current_state": "exact drawing, photo not recovered",
+      "next_evidence": "original Aruz 2014 fig11; no substitute guessed",
+      "priority": "2"
+    },
+    {
+      "id": "AyiaIrini3:17",
+      "current_state": "historical report four signs, exact archaeological locator, no close-up",
+      "next_evidence": "Pecorella fig32 and reanalysis archive; match physical object",
+      "priority": "1"
+    },
+    {
+      "id": "ArperaA1499/M173",
+      "current_state": "historical two signs, no photo",
+      "next_evidence": "exact old inventory and handle photograph",
+      "priority": "1"
+    },
+    {
+      "id": "ArperaM176",
+      "current_state": "shared 1953/III.13/6 not unique object",
+      "next_evidence": "disambiguate M176 and M177 with separate photos",
+      "priority": "1"
+    },
+    {
+      "id": "ArperaM177",
+      "current_state": "shared 1953/III.13/6 not unique object",
+      "next_evidence": "disambiguate M176 and M177 with separate photos",
+      "priority": "1"
+    },
+    {
+      "id": "EvretiVIII:28/#206",
+      "current_state": "probable match, known excluded object",
+      "next_evidence": "original Catling plate157 and museum record, no new text",
+      "priority": "2"
+    },
+    {
+      "id": "Pyla72",
+      "current_state": "historical two signs, no close-up",
+      "next_evidence": "photograph of exact #72, determine 12/82 or 12/57 independent",
+      "priority": "1"
+    },
+    {
+      "id": "##217",
+      "current_state": "discrepancy unresolved",
+      "next_evidence": "compare actual source edition and photo without auto-merge",
+      "priority": "2"
+    },
+    {
+      "id": "Galinoporni",
+      "current_state": "original published photo recovered, missing working-corpus record",
+      "next_evidence": "verify exact number, segmentation and duplicate, compare competing readings",
+      "priority": "1"
+    },
+    {
+      "id": "##207A/B",
+      "current_state": "existing tablet recovered exact field records; archival photos located, join disputed",
+      "next_evidence": "obtain photo negatives and cross-check 1193 join; not new",
+      "priority": "2"
+    },
+    {
+      "id": "pt1910",
+      "current_state": "1969 inscribed ball confirmed two primary records, photo/number missing",
+      "next_evidence": "34CDF713 negative/leaf identification; Cyprus Museum register, exact 7W104",
+      "priority": "1"
+    },
+    {
+      "id": "pt2051",
+      "current_state": "1971 three CM signs, exact diary and plan; photo/ID missing",
+      "next_evidence": "34CDF713 and 792-1, C.71 inventory; Pelon original diary",
+      "priority": "1"
+    },
+    {
+      "id": "ENKO1971SURF7",
+      "current_state": "1971 seven-sign surface ball published; photo/ID missing",
+      "next_evidence": "archive and museum inventory search with both XXII/erroneous XXI aliases",
+      "priority": "1"
+    }
+  ]
+}
